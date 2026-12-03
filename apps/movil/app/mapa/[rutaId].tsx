@@ -1,3 +1,6 @@
+// Recibe la ruta desde el mapa, el directorio o el detalle de un lugar. Dibuja el trazado,
+// filtra paradas por día y muestra la posición de demostración del camión.
+
 import {
   AVISO_HORARIOS,
   AVISO_NO_OFICIAL,
