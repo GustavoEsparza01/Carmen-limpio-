@@ -1,3 +1,6 @@
+// Reúne tipografía, espaciado, colores y estilos compartidos por las pantallas y los
+// componentes móviles.
+
 import { COLORES, type EstadoHoy, type Turno } from '@carmen-limpio/compartido';
 import { StyleSheet, type ViewStyle } from 'react-native';
 
