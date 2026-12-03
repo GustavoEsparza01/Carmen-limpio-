@@ -1,3 +1,6 @@
+// Define los tipos de lugares, horarios y rutas. Construye el directorio a partir de los
+// lugares y expone la búsqueda y los filtros que usan las apps.
+
 import { coincide } from './busqueda.ts';
 import { LUGARES } from './catalogo.generado.ts';
 import { DIAS_SEMANA, type Dia, type Turno } from './constantes.ts';
@@ -51,6 +54,8 @@ export const ETIQUETA_TIPO: Record<TipoLugar, string | null> = {
 
 export { LUGARES };
 
+// Cada entrada de horario vincula un lugar con una ruta. Al agruparlas se construyen las
+// listas y los filtros que muestran las pantallas.
 export function agruparRutas(lugares: readonly Lugar[] = LUGARES): Ruta[] {
   const rutas = new Map<string, Ruta>();
   for (const lugar of lugares) {
@@ -68,6 +73,8 @@ export const RUTAS = agruparRutas();
 
 // El catálogo incluido en la app es el respaldo sin conexión. Al llegar el de Supabase se reemplaza
 // en el mismo arreglo, para que todo lo que ya importó LUGARES y RUTAS vea los datos nuevos.
+// El catálogo remoto se aplica sobre las colecciones ya exportadas para que las pantallas que
+// las importan lean los valores actualizados.
 export function reemplazarCatalogo(lugares: readonly Lugar[]): void {
   LUGARES.splice(0, LUGARES.length, ...lugares);
   RUTAS.splice(0, RUTAS.length, ...agruparRutas(LUGARES));

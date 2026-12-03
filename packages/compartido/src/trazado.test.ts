@@ -1,3 +1,6 @@
+// Compara los trazos incluidos en la app con los GeoJSON de las herramientas y comprueba la
+// correspondencia entre rutas, lugares y paradas.
+
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';

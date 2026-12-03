@@ -1,3 +1,6 @@
+// Prueba el avance del marcador sobre el recorrido y la lectura de posiciones de Supabase en
+// GeoJSON y EWKB.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {

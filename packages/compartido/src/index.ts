@@ -1,3 +1,6 @@
+// Punto de entrada del paquete compartido. Reexporta los datos y utilidades que importan las
+// apps y sus pruebas.
+
 export * from './asistente.ts';
 export * from './busqueda.ts';
 export * from './catalogo.ts';

@@ -1,3 +1,6 @@
+// Contiene los lugares y horarios incluidos en la aplicación. El generador toma los catálogos
+// de herramientas/rutas/data y catalogo.ts expone estos datos a sus consumidores.
+
 // Generado por herramientas/rutas/scripts/generar-catalogo.ts. No editar a mano.
 import type { Lugar } from './catalogo.ts';
 

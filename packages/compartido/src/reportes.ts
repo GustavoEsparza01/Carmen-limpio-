@@ -1,3 +1,6 @@
+// Reúne los modelos y las reglas de reportes. Valida borradores, convierte filas de Supabase
+// y describe las transiciones que el panel puede ofrecer.
+
 import { lugarPorId } from './catalogo.ts';
 import { DIAS_SEMANA, NOMBRE_DIA, VENTANAS, ZONA_HORARIA, type Dia } from './constantes.ts';
 import { momentoEnMerida } from './hoy.ts';

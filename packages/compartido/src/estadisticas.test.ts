@@ -1,3 +1,6 @@
+// Prueba los totales, las semanas en hora de Mérida y la selección de ubicaciones que se
+// muestran en el mapa de estadísticas.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { calcularEstadisticas, lunesDe, type ReporteParaEstadistica } from './estadisticas.ts';

@@ -1,3 +1,6 @@
+// Comprueba el inventario de carteles, la búsqueda por nombre y la conservación de horarios
+// aun cuando una ubicación queda pendiente.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { buscarLugares, LUGARES, lugarPorId, tieneMapa } from './catalogo.ts';

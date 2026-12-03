@@ -1,3 +1,6 @@
+// Calcula los recordatorios futuros usando los lugares guardados, su horario y el tipo de
+// aviso elegido. Expo recibe las fechas ya calculadas.
+
 import { lugarPorId, type Horario, type Lugar } from './catalogo.ts';
 import {
   AVISO_FUENTE_HOY,
@@ -76,6 +79,8 @@ export function avisosDeLugar(lugar: Lugar, tipo: Recordatorio, ahora: Date): Av
   return avisos;
 }
 
+// Agrupa los avisos de todos los lugares guardados para que el módulo de notificaciones
+// programe la lista resultante.
 export function avisosProgramados(guardados: readonly LugarGuardado[], ahora: Date): AvisoProgramado[] {
   return guardados
     .flatMap((g) => {

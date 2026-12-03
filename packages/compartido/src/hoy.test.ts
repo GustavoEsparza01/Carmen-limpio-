@@ -1,3 +1,6 @@
+// Prueba las fronteras de las ventanas y los cambios de día para el resumen de recolección
+// que ve la persona en el móvil.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { LUGARES, lugarPorId, type Horario } from './catalogo.ts';

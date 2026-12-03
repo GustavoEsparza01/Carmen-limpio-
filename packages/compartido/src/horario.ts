@@ -1,3 +1,6 @@
+// Convierte los días y la ventana de un turno en texto breve para tarjetas, detalles y
+// respuestas de horario.
+
 import { DIAS_CARTEL, DIAS_SEMANA, NOMBRE_DIA, VENTANAS, type Dia, type Turno } from './constantes.ts';
 
 export function listaDias(dias: readonly Dia[]): string {

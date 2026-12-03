@@ -1,3 +1,6 @@
+// Define el modelo de los avisos y el servicio con datos de ejemplo que usa la app cuando
+// falta la configuración remota.
+
 export type TipoAviso = 'horario' | 'servicio' | 'general';
 
 export interface AvisoCiudad {

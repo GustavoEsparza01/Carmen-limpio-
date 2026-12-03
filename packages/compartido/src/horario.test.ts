@@ -1,3 +1,6 @@
+// Comprueba el texto de los días y ventanas que aparece en tarjetas y detalles, incluidas las
+// excepciones de los carteles.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { listaDias, textoHorario } from './horario.ts';

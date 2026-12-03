@@ -1,3 +1,6 @@
+// Normaliza nombres y consultas para que el catálogo reconozca acentos, abreviaturas y
+// variantes. La misma normalización permite formar identificadores de lugares.
+
 const ABREVIATURAS: Record<string, string> = {
   av: 'avenida',
   frac: 'fraccionamiento',

@@ -1,3 +1,6 @@
+// Calcula distancias y posiciones intermedias para el camión de demostración y traduce los
+// formatos de coordenadas que llegan de Supabase.
+
 import type { Coordenadas } from './trazado.ts';
 
 // Camión de demostración: avanza sobre el trazado ilustrativo a velocidad acelerada.
@@ -46,6 +49,8 @@ export function duracionSimulacion(longitud: number): number {
   return Math.min(DURACION_MAXIMA_MS, Math.max(DURACION_MINIMA_MS, duracion));
 }
 
+// Encuentra el tramo correspondiente a la distancia acumulada y devuelve el punto y el rumbo
+// para dibujar el marcador.
 export function posicionEnRecorrido({ linea, acumulado, longitud }: Recorrido, distancia: number): PosicionSimulada {
   if (linea.length < 2) {
     return { coordenadas: linea[0] ?? [0, 0], haciaElOeste: false };

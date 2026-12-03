@@ -1,3 +1,6 @@
+// Verifica la agrupación de lugares en rutas, su orden y los filtros por día que usa la
+// pantalla de mapas.
+
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';

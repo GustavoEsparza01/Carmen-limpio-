@@ -1,3 +1,6 @@
+// Proyecta, simplifica y escala una línea de ruta para convertirla en segmentos que quepan en
+// la miniatura de una tarjeta móvil.
+
 import type { Ruta } from './catalogo.ts';
 import { medirRecorrido } from './simulacion.ts';
 import { lugaresUbicados, trazadoDeRuta, type Coordenadas } from './trazado.ts';
@@ -66,6 +69,8 @@ function aCajaUnitaria(puntos: readonly Punto[]): Punto[] {
   return puntos.map(([x, y]) => [(x - minX) / escala, (y - minY) / escala]);
 }
 
+// Ajusta los puntos a la caja disponible sin deformar la proporción del trazado que se dibuja
+// en la tarjeta.
 function encajar(puntos: readonly Punto[], ancho: number, alto: number, margen: number): Punto[] {
   const xs = puntos.map(([x]) => x);
   const ys = puntos.map(([, y]) => y);

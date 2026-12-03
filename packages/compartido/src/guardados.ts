@@ -1,3 +1,6 @@
+// Contiene las operaciones sobre la lista de lugares guardados y su migración desde el
+// formato anterior. El proveedor móvil se encarga de persistir el resultado.
+
 export type EtiquetaLugar = 'casa' | 'trabajo' | 'otro';
 export type Recordatorio = 'ninguno' | 'nocheAnterior' | 'antesDeVentana';
 
@@ -43,6 +46,8 @@ function leerLista(texto: string): LugarGuardado[] | null {
 }
 
 // El formato anterior guardaba solo el id de un lugar: se conserva como "casa".
+// Al iniciar, se intenta leer la lista actual. Si no se puede, se recupera el favorito que
+// guardaban las versiones anteriores.
 export function migrarGuardados(guardados: string | null, favoritaAnterior: string | null): LugarGuardado[] {
   const lista = guardados === null ? null : leerLista(guardados);
   if (lista) return lista;

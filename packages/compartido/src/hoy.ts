@@ -1,3 +1,6 @@
+// Compara el momento actual en Mérida con los horarios de un lugar. Devuelve el estado de la
+// ventana y la próxima recolección para el resumen de Inicio.
+
 import type { Horario } from './catalogo.ts';
 import { DIAS_SEMANA, NOMBRE_DIA, VENTANAS, ZONA_HORARIA, type Dia, type Turno } from './constantes.ts';
 

@@ -1,3 +1,6 @@
+// Datos generados de líneas y paradas por ID de ruta. trazado.ts los usa para resolver
+// consultas de mapas, siluetas y ubicaciones.
+
 // Generado por herramientas/rutas/scripts/generar-trazado.ts. No editar a mano.
 import type { Trazado } from './trazado.ts';
 

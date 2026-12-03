@@ -1,3 +1,6 @@
+// Prueba que las miniaturas sean continuas, proporcionadas y lo suficientemente simples para
+// dibujarse en las tarjetas.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { RUTAS } from './catalogo.ts';

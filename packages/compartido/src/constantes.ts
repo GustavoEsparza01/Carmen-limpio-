@@ -1,3 +1,6 @@
+// Centraliza la zona horaria y ventanas de recolección, junto con etiquetas y mensajes que
+// comparten las pantallas.
+
 export const ZONA_HORARIA = 'America/Merida';
 
 export const DIAS_SEMANA = ['lunes', 'martes', 'miercoles', 'jueves', 'viernes', 'sabado', 'domingo'] as const;

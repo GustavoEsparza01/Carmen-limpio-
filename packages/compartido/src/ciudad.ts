@@ -1,3 +1,6 @@
+// Organiza los trazados y colores del mapa de ciudad. Ofrece filtros por turno y traduce las
+// líneas que se tocan en identificadores de rutas.
+
 import { RUTAS, type Ruta } from './catalogo.ts';
 import type { Turno } from './constantes.ts';
 import { limitesDe, trazadoDeRuta, type Coordenadas } from './trazado.ts';
@@ -71,6 +74,8 @@ function limitesDeTrazados(trazados: TrazadosDeCiudad): ReturnType<typeof limite
 export const LIMITES_CIUDAD = limitesDeTrazados(TRAZADOS_CIUDAD);
 
 // Las rutas pueden compartir calle: un toque puede alcanzar varias, una vez cada una.
+// Identifica las rutas bajo el punto tocado y elimina repetidos para que cada opción aparezca
+// una sola vez.
 export function rutasTocadas(propiedades: readonly (Partial<PropiedadesTrazado> | null | undefined)[]): string[] {
   const ids = propiedades.flatMap((p) => (p?.rutaId ? [p.rutaId] : []));
   return [...new Set(ids)].sort((a, b) => a.localeCompare(b));

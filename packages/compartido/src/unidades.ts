@@ -1,3 +1,6 @@
+// Arma el inventario inicial de unidades a partir de los números de ruta y vincula los turnos
+// correspondientes para los datos de ejemplo.
+
 import { RUTAS } from './catalogo.ts';
 
 export interface Unidad {

@@ -1,3 +1,6 @@
+// Expone las líneas, las paradas y los límites de cada ruta. Los mapas y los formularios lo
+// usan para buscar coordenadas por identificador.
+
 import type { Confianza } from './catalogo.ts';
 import { TRAZADOS } from './trazado.generado.ts';
 

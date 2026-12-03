@@ -1,3 +1,6 @@
+// Cubre la validación de los tres tipos de reporte, las fechas locales, la conversión de
+// filas y las reglas del seguimiento.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { AVISO_PRIVACIDAD, AVISO_REPORTES } from './constantes.ts';

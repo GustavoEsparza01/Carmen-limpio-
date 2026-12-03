@@ -1,3 +1,6 @@
+// Verifica las asignaciones de demostración y los conteos de confianza que se muestran en el
+// resumen del panel.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { contarConfianza, entradasSinUbicar } from './catalogo.ts';

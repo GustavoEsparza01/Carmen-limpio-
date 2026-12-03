@@ -1,3 +1,6 @@
+// Agrupa los reportes por semana, tipo y estado. Calcula tiempos y puntos para las cifras,
+// gráficas y el mapa del panel.
+
 import { DIAS_SEMANA } from './constantes.ts';
 import { diaDeFecha, fechaEnMerida, type EstadoReporte, type Reporte, type TipoReporte } from './reportes.ts';
 import { ubicacionDeLugar, type Coordenadas } from './trazado.ts';
@@ -50,6 +53,8 @@ function mediana(valores: number[]): number | null {
   return orden.length % 2 ? orden[medio]! : (orden[medio - 1]! + orden[medio]!) / 2;
 }
 
+// De una misma lista salen los conteos, la serie semanal y los puntos del mapa, para que la
+// vista use las mismas reglas en sus secciones.
 export function calcularEstadisticas(reportes: readonly ReporteParaEstadistica[], ahora: Date): Estadisticas {
   const porEstado = vacio(ESTADOS);
   const porTipo = Object.fromEntries(TIPOS.map((t) => [t, vacio(ESTADOS)])) as Record<

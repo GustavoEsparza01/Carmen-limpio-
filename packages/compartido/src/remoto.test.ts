@@ -1,3 +1,6 @@
+// Verifica la conversión de filas de Supabase, la vigencia de avisos y asignaciones y la
+// conservación de los datos del catálogo.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { agruparRutas, LUGARES, type Lugar } from './catalogo.ts';

@@ -1,3 +1,6 @@
+// Convierte las filas de Supabase al modelo que entienden la app y el panel. También contiene
+// reglas para vigencias y cambios de asignación.
+
 import { lugarPorId, type Confianza, type Horario, type Lugar, type TipoLugar } from './catalogo.ts';
 import { DIAS_SEMANA, type Dia, type Turno } from './constantes.ts';
 import type { AvisoCiudad, TipoAviso } from './servicios.ts';
@@ -55,6 +58,8 @@ const ordenDia = (d: Dia) => DIAS_SEMANA.indexOf(d);
 
 // Rechaza un catálogo dudoso en lugar de mostrarlo: la app sigue con el que ya tiene.
 // Un lugar sin horario no es un error: el panel puede quitarlo de su última ruta, y sin días no hay nada que consultar.
+// Convierte las filas con relaciones de Supabase en los objetos de catálogo que espera el
+// móvil y valida su contenido antes de usarlo.
 export function lugaresDesdeFilas(filas: readonly FilaLugar[]): Lugar[] {
   const conHorario = (filas ?? []).filter((fila) => fila.horarios?.length);
   if (!conHorario.length) throw new CatalogoInvalido('Catálogo vacío');

@@ -1,3 +1,6 @@
+// Define las reglas que la app usa para encontrar lugares y responder preguntas con el
+// catálogo. Incluye los límites y avisos de la consulta remota y las reglas de voz.
+
 import { palabras, sinFaltas } from './busqueda.ts';
 import { etiquetaRuta, LUGARES, type Lugar } from './catalogo.ts';
 import { AVISO_FUENTE_HOY, AVISO_POR_CONFIRMAR } from './constantes.ts';

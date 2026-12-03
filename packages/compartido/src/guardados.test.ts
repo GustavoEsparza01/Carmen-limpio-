@@ -1,3 +1,6 @@
+// Cubre la migración de lugares favoritos, los cambios en la lista y el calendario que
+// generan las preferencias de recordatorio.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { lugarPorId } from './catalogo.ts';

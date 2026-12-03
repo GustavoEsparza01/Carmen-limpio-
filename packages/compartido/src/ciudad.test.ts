@@ -1,3 +1,6 @@
+// Comprueba que las rutas del mapa general tengan trazados, colores legibles y una selección
+// correcta al tocar líneas superpuestas.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { RUTAS } from './catalogo.ts';

@@ -1,3 +1,6 @@
+// Pruebas del asistente local. Comprueban el reconocimiento de lugares y que las respuestas
+// usen las ventanas y las fuentes del catálogo.
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { elegirVoz, lugaresEnTexto, PREGUNTAS_SUGERIDAS, responderHorario, siguientesPreguntas, textoParaVoz } from './asistente.ts';
