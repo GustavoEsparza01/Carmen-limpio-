@@ -1,3 +1,6 @@
+// Carga los avisos desde estado/avisos y traduce el resultado a tarjetas, estados de carga o
+// mensajes de error.
+
 import {
   AVISO_AVISOS_EJEMPLO,
   AVISO_AVISOS_EQUIPO,

@@ -1,3 +1,6 @@
+// Pantalla de entrada a Reportes. Según la sesión y el aviso de privacidad, ofrece crear
+// cuenta, iniciar sesión, enviar un reporte o consultar los ya enviados.
+
 import {
   AVISO_REPORTES,
   COLORES,

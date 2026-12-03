@@ -1,3 +1,6 @@
+// Dibuja los trazados de toda la ciudad, filtra por turno o ruta y abre el mapa de detalle
+// cuando se elige un recorrido.
+
 import {
   AVISO_SIN_MAPA,
   COLORES,
@@ -127,6 +130,8 @@ export default function MapaCiudad() {
   const [tocadas, setTocadas] = useState<string[]>([]);
 
   const rutas = useMemo(() => rutasDeTurno(turno), [turno]);
+  // La capa del mapa recibe IDs de rutas visibles. El filtro puede mostrar una sola ruta o
+  // las de todo el turno.
   const visibles = soloRuta ? [soloRuta] : rutas.map((r) => r.id);
   const ruta = elegida ? rutaPorId(elegida) : undefined;
   const otras = tocadas.flatMap((id) => {

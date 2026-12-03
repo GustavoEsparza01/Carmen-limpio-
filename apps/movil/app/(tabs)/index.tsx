@@ -1,3 +1,7 @@
+// La pantalla de inicio combina la búsqueda del catálogo y los lugares guardados. Los
+// resultados abren el detalle del lugar y los accesos llevan al asistente o al listado de
+// rutas.
+
 import {
   AVISO_NO_OFICIAL_CORTO,
   buscarLugares,
@@ -79,6 +83,8 @@ export default function Inicio() {
   const [consulta, setConsulta] = useState('');
   const resultados = useMemo(() => buscarLugares(consulta), [consulta]);
   const buscando = consulta.trim().length > 0;
+  // El lugar seleccionado alimenta la tarjeta de horarios de Inicio. Si ya no existe en la
+  // lista, se usa el primer guardado.
   const guardado = guardados.find((g) => g.lugarId === elegidoId) ?? guardados[0];
   const lugarGuardado = guardado ? lugarPorId(guardado.lugarId) : undefined;
 

@@ -1,3 +1,6 @@
+// Define las cuatro pestañas que Expo Router muestra en la navegación principal y vincula
+// cada botón con su pantalla.
+
 import { COLORES } from '@carmen-limpio/compartido';
 import { Ionicons } from '@expo/vector-icons';
 import { Tabs } from 'expo-router';
