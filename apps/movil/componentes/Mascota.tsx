@@ -1,3 +1,5 @@
+// Muestra la imagen estática de la mascota al tamaño que solicita la pantalla que la incluye.
+
 import { Image, StyleSheet, View } from 'react-native';
 
 // Único punto de uso del camarón: sus derechos siguen sin confirmar (ver docs/decisiones.md).

@@ -1,3 +1,6 @@
+// Define los mosaicos y el estilo base de los mapas móviles. La URL de prueba se usa para
+// comprobar si el mapa se puede cargar.
+
 // El servidor público de OpenStreetMap solo sirve para el prototipo.
 const URL_MOSAICOS = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 

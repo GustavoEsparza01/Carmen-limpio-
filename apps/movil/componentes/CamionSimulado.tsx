@@ -1,3 +1,6 @@
+// Dibuja el marcador del camión. La versión local interpola el movimiento sobre una línea y
+// la remota recibe un punto calculado fuera del componente.
+
 import {
   COLORES,
   duracionSimulacion,

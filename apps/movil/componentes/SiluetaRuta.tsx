@@ -1,3 +1,6 @@
+// Usa la geometría simplificada del paquete compartido para dibujar una miniatura de ruta
+// dentro de la lista móvil.
+
 import { colorDeRuta, COLORES, siluetaDeRuta, type Ruta } from '@carmen-limpio/compartido';
 import { Ionicons } from '@expo/vector-icons';
 import { memo, useMemo } from 'react';

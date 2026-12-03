@@ -1,3 +1,6 @@
+// Toma un lugar y la hora actual y presenta el estado de recolección que calcula el paquete
+// compartido. Sus botones abren el detalle del lugar o el mapa correspondiente.
+
 import {
   AVISO_FUENTE_HOY,
   AVISO_POR_CONFIRMAR,

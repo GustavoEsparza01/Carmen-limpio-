@@ -1,3 +1,6 @@
+// Traduce los estados del asistente, como escuchar o hablar, en animaciones de la mascota y
+// respeta la preferencia de movimiento reducido.
+
 import { useEffect, useRef } from 'react';
 import { Animated, Easing } from 'react-native';
 import { useReducirAnimacion } from '../estado/animacion';

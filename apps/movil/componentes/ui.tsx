@@ -1,3 +1,6 @@
+// Agrupa controles y tarjetas de uso común. Las pantallas les pasan contenido y callbacks
+// para mantener el mismo aspecto y decidir la navegación desde cada pantalla.
+
 import {
   ATRIBUCION_OSM,
   COLORES,

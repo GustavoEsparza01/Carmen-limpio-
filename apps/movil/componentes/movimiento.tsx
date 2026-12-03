@@ -1,3 +1,6 @@
+// Reúne animaciones reutilizables para entradas, carga y elementos decorativos que aparecen
+// en las pantallas móviles.
+
 import { COLORES } from '@carmen-limpio/compartido';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useFocusEffect } from 'expo-router';

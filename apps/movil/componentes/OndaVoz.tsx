@@ -1,3 +1,6 @@
+// Convierte el volumen que entrega estado/voz en alturas para las barras que acompañan al
+// micrófono.
+
 import { COLORES } from '@carmen-limpio/compartido';
 import { Animated, StyleSheet, View } from 'react-native';
 import { RADIO } from '../estilos/tema';

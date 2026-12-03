@@ -1,3 +1,6 @@
+// Reúne selectores de lugar, coordenadas y foto. Informa los cambios mediante callbacks para
+// que la pantalla de nuevo reporte conserve el borrador.
+
 import {
   AVISO_SIN_MAPA,
   AVISO_SIN_PERMISO_CAMARA,
