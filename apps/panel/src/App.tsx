@@ -1,3 +1,6 @@
+// Define las vistas del panel y cambia el contenido central según la opción seleccionada en
+// la navegación.
+
 import { AVISO_NO_OFICIAL } from '@carmen-limpio/compartido';
 import { useEffect, useState, type ComponentType } from 'react';
 import { Acceso, useDatosPanel } from './Acceso';

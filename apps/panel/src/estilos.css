@@ -1,3 +1,8 @@
+/*
+Estilos del panel administrativo. Definen la navegación, los formularios, las listas y los
+mapas de las vistas de src/vistas.
+*/
+
 :root {
   --primario: #0b4f6c;
   --primario-suave: #e3eff4;

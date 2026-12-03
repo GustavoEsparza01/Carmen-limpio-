@@ -1,3 +1,6 @@
+// Inicia sesión, consulta es_admin y carga el catálogo y las unidades que comparten las
+// vistas del panel mediante useDatosPanel.
+
 import {
   CONSULTA_LUGARES,
   CONSULTA_UNIDADES,

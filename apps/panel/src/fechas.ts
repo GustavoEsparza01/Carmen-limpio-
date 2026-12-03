@@ -1,3 +1,6 @@
+// Convierte entre ISO y los campos y etiquetas del panel en la zona de Mérida, especialmente
+// al editar vigencias de avisos.
+
 import { ZONA_HORARIA } from '@carmen-limpio/compartido';
 
 // Los campos datetime-local no traen zona: se interpretan siempre como hora de Mérida,

@@ -1,3 +1,6 @@
+// Comparte el cliente de Supabase del panel y calcula la fecha local que usan las pantallas
+// de asignaciones y operación.
+
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
 // Solo la clave anon (pública). La service_role jamás llega al panel: los permisos los da la RLS.
