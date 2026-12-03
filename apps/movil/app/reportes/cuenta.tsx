@@ -1,3 +1,6 @@
+// Usa el parámetro modo para alternar registro e inicio de sesión. Delega las operaciones al
+// proveedor de cuenta y abre la recuperación si se solicita.
+
 import { COLORES, LARGO_MINIMO_CLAVE, validarCuenta } from '@carmen-limpio/compartido';
 import { Ionicons } from '@expo/vector-icons';
 import { router, Stack, useLocalSearchParams } from 'expo-router';

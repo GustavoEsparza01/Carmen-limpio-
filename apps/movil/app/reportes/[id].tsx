@@ -1,3 +1,6 @@
+// Recibe el ID después del envío o desde la lista de Reportes. Muestra los datos y el
+// historial del reporte cargado por el proveedor de cuenta.
+
 import {
   AVISO_REPORTES,
   COLORES,

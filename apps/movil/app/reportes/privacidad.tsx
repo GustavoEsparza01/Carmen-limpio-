@@ -1,3 +1,6 @@
+// Muestra el aviso que se usa antes del registro y permite consultarlo en modo de lectura
+// desde otras pantallas.
+
 import { AVISO_PRIVACIDAD, AVISO_PRIVACIDAD_BORRADOR } from '@carmen-limpio/compartido';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';

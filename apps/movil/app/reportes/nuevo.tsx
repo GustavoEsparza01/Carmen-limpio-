@@ -1,3 +1,6 @@
+// Arma el borrador según el tipo de reporte, valida sus datos y lo entrega al proveedor de
+// cuenta. Tras el alta, abre el detalle con el ID devuelto.
+
 import {
   AVISO_REPORTES,
   COLORES,
@@ -39,6 +42,8 @@ export default function NuevoReporte() {
   const fechas = fechasConRecoleccion(borrador.lugarId, ahora);
   const cambiar = (campos: Partial<BorradorReporte>) => setBorrador((actual) => ({ ...actual, ...campos }));
 
+  // Se valida el borrador antes de subir los datos. El ID devuelto conecta el formulario con
+  // la pantalla de seguimiento.
   const guardar = async () => {
     setRevisar(true);
     if (Object.keys(errores).length > 0 || guardando) return;

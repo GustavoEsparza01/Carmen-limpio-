@@ -1,3 +1,6 @@
+// Recibe el correo si viene desde el inicio de sesión y pide al proveedor de cuenta que envíe
+// el enlace de recuperación.
+
 import { COLORES, validarCorreo } from '@carmen-limpio/compartido';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
