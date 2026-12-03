@@ -1,3 +1,6 @@
+// Proporciona un reloj reactivo para refrescar los estados de horario sin que cada pantalla
+// administre su propio temporizador.
+
 import { useEffect, useState } from 'react';
 import { AppState } from 'react-native';
 

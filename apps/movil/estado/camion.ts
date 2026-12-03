@@ -1,3 +1,6 @@
+// Consulta la última posición de la ruta y escucha cambios en Supabase Realtime para
+// alimentar el marcador del mapa de detalle.
+
 import { puntoDesdeGeometria, type Coordenadas } from '@carmen-limpio/compartido';
 import { useEffect, useState } from 'react';
 import { conLimite, supabase } from './supabase';

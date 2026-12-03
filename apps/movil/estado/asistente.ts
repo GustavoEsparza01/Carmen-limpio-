@@ -1,3 +1,6 @@
+// Guarda la aceptación del aviso y el identificador local. Envía las consultas a la función
+// asistente de Supabase y convierte sus errores en estados que la pantalla puede mostrar.
+
 import {
   HISTORIAL_MAXIMO,
   LARGO_MAXIMO_HISTORIAL,

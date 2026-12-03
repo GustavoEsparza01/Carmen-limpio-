@@ -1,3 +1,6 @@
+// Comparte la preferencia de accesibilidad de movimiento reducido con los componentes
+// animados del móvil.
+
 import { useSyncExternalStore } from 'react';
 import { AccessibilityInfo } from 'react-native';
 

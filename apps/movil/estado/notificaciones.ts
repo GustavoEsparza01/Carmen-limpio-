@@ -1,3 +1,6 @@
+// Traduce los recordatorios calculados por el paquete compartido en notificaciones locales de
+// Expo y devuelve cuántas quedaron programadas.
+
 import { avisosProgramados, COLORES, type LugarGuardado } from '@carmen-limpio/compartido';
 import * as Notificaciones from 'expo-notifications';
 

@@ -1,3 +1,6 @@
+// Conecta la pantalla del asistente con el reconocimiento y la síntesis de voz del
+// dispositivo. Entrega transcripción, errores y nivel de audio a la interfaz.
+
 import { elegirVoz, LUGARES, textoParaVoz, type FallaVoz } from '@carmen-limpio/compartido';
 import { useFocusEffect } from 'expo-router';
 import * as Speech from 'expo-speech';

@@ -1,3 +1,6 @@
+// Mantiene los lugares guardados y el indicador de bienvenida en AsyncStorage. Los cambios de
+// preferencias actualizan la programación de notificaciones locales.
+
 import {
   cambiarRecordatorio as cambiarEnLista,
   guardarLugar,
@@ -56,6 +59,8 @@ export function ProveedorGuardados({ children }: { children: ReactNode }) {
       .finally(() => setCargado(true));
   }, []);
 
+  // Una actualización afecta la pantalla de inmediato, guarda la lista en el dispositivo y
+  // recalcula las notificaciones programadas.
   function actualizar(lista: LugarGuardado[]) {
     actual.current = lista;
     setGuardados(lista);

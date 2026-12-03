@@ -1,3 +1,6 @@
+// Comprueba si responde el servidor de mosaicos. Los mapas usan el resultado para decidir si
+// muestran la capa base o un aviso de conexión.
+
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { URL_PRUEBA_MAPA } from '../componentes/mapaBase';

@@ -1,3 +1,6 @@
+// Lee avisos publicados de Supabase o los ejemplos del paquete compartido. Agrega enlaces
+// temporales a las imágenes para la pestaña de Avisos.
+
 import {
   avisosDesdeFilas,
   BUCKET_IMAGENES_AVISOS,

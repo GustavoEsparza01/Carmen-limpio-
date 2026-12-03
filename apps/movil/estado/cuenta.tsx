@@ -1,3 +1,6 @@
+// Centraliza la sesión y la privacidad de Reportes. Usa Supabase Auth, las tablas de reportes
+// y perfiles y el almacenamiento de fotos, y comparte el resultado con las pantallas.
+
 import {
   BUCKET_FOTOS_REPORTES,
   CONFIRMACION_CORREO,
@@ -105,6 +108,8 @@ export function ProveedorCuenta({ children }: { children: ReactNode }) {
     return () => data.subscription.unsubscribe();
   }, []);
 
+  // El perfil indica qué versión de privacidad aceptó la sesión. Las pantallas usan ese dato
+  // para habilitar el formulario.
   const cargarPerfil = useCallback(async (id: string) => {
     const { data } = revisar(
       await conLimite(cliente().from('perfiles').select('privacidad_version').eq('id', id).maybeSingle()),
@@ -112,6 +117,8 @@ export function ProveedorCuenta({ children }: { children: ReactNode }) {
     setPrivacidadVigente(data?.privacidad_version === VERSION_AVISO_PRIVACIDAD);
   }, []);
 
+  // La lista y el detalle de Reportes se actualizan desde la misma vista de Supabase, que
+  // incluye el historial.
   const recargar = useCallback(async () => {
     if (!supabase || !usuario) return;
     setCargandoReportes(true);
@@ -173,6 +180,8 @@ export function ProveedorCuenta({ children }: { children: ReactNode }) {
     await cliente().auth.signOut();
   };
 
+  // La ruta del objeto queda asociada al autor y se guarda en la fila del reporte para pedir
+  // después una URL temporal.
   const subirFoto = async (uri: string, autor: string) => {
     const datos = await new File(uri).arrayBuffer();
     if (datos.byteLength > PESO_MAXIMO_FOTO) throw new MensajeVecino('La foto pesa más de 5 MB. Elige otra o toma una nueva.');
@@ -186,6 +195,8 @@ export function ProveedorCuenta({ children }: { children: ReactNode }) {
     return ruta;
   };
 
+  // Primero guarda la foto si existe. Si falla el alta del reporte, intenta retirar del
+  // almacenamiento la foto recién subida.
   const crear = async (borrador: BorradorReporte) => {
     if (!usuario) throw new MensajeVecino('Inicia sesión para reportar.');
     const conFoto = borrador.tipo !== 'noPaso' && borrador.fotoUri;
@@ -213,6 +224,8 @@ export function ProveedorCuenta({ children }: { children: ReactNode }) {
     return data?.signedUrl ?? null;
   }, []);
 
+  // Antes de pedir la eliminación de la cuenta, retira los archivos del usuario del
+  // almacenamiento de reportes.
   const eliminarCuenta = async () => {
     if (!usuario) return;
     const fotos = cliente().storage.from(BUCKET_FOTOS_REPORTES);

@@ -1,3 +1,6 @@
+// Crea el cliente móvil con las variables públicas de Expo y conserva la sesión en
+// AsyncStorage. Expone el límite de espera que usan los módulos de estado.
+
 import 'react-native-url-polyfill/auto';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';

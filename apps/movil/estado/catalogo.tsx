@@ -1,3 +1,6 @@
+// Conecta el catálogo móvil con la tabla lugares y con la caché de AsyncStorage. Comparte el
+// estado de carga de esa actualización con las pantallas.
+
 import { CONSULTA_LUGARES, lugaresDesdeFilas, reemplazarCatalogo, type FilaLugar } from '@carmen-limpio/compartido';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useState, type ReactNode } from 'react';

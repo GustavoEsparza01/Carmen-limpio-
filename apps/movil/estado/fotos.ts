@@ -1,3 +1,6 @@
+// Abre la cámara o la galería y guarda una copia privada para adjuntarla al reporte. También
+// permite retirar esa copia del dispositivo.
+
 import { Directory, File, Paths } from 'expo-file-system';
 import * as Selector from 'expo-image-picker';
 
