@@ -1,3 +1,6 @@
+// Entrada de la función asistente en Supabase. Inicializa los clientes y el proveedor, carga
+// contexto de la base y conecta esas dependencias con el manejador HTTP.
+
 // Función de Supabase (Deno). La clave de Gemini es un secreto del proyecto y la service_role solo existe aquí.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 import { textoDatos, type FilaAviso, type FilaLugar } from './contexto.ts';

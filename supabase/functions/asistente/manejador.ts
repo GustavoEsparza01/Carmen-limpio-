@@ -1,3 +1,6 @@
+// Valida la petición del móvil y decide si consulta al proveedor según el cupo. Devuelve una
+// respuesta JSON con texto o el motivo del fallo.
+
 import { instrucciones, ocultarDatos, revisarRespuesta } from './contexto.ts';
 import type { Mensaje, Proveedor } from './proveedor.ts';
 
@@ -66,6 +69,8 @@ export async function manejar(peticion: Request, dep: Dependencias): Promise<Res
   // En los registros va el motivo, nunca lo que se preguntó ni lo que se contestó.
   try {
     const datos = await dep.datos();
+    // El cupo se consulta antes de invocar al proveedor. El código 429 indica al móvil qué
+    // límite se alcanzó.
     const cupo = await dep.apartar(pregunta.dispositivo);
     if (cupo !== 'ok') return falla(cupo, 429);
     const texto = await dep.proveedor({ instrucciones: instrucciones(datos, dep.ahora()), mensajes: pregunta.mensajes });

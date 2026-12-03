@@ -1,3 +1,6 @@
+// Convierte horarios y avisos de Supabase en contexto para el modelo. También limpia datos
+// personales y comprueba las horas de la respuesta.
+
 // Datos e instrucciones que recibe la IA, y la revisión de lo que contesta.
 // Vive dentro de la función porque Supabase solo documenta importar desde supabase/functions.
 

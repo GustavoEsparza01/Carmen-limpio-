@@ -1,3 +1,6 @@
+// Prueba la función del asistente con dependencias simuladas. Cubre validación, cupos,
+// disponibilidad del proveedor y tratamiento de preguntas y respuestas.
+
 // Se ejecutan con Node (npm test). index.ts no: necesita Deno y la base.
 import assert from 'node:assert/strict';
 import { test } from 'node:test';

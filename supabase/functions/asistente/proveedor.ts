@@ -1,3 +1,6 @@
+// Adapta el servicio Gemini a la interfaz que usa el manejador. Construye la petición y
+// convierte las respuestas y fallos del proveedor al formato interno.
+
 // El proveedor de IA es intercambiable: cambiarlo no toca la app ni el resto de la función.
 
 export interface Mensaje {
