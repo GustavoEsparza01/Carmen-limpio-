@@ -1,3 +1,6 @@
+-- Conecta la privacidad, el detalle de reportes y la eliminación de cuenta con las
+-- operaciones que usa el proveedor móvil.
+
 -- Fase 4: reportes reales desde la app.
 
 -- Aviso de privacidad -------------------------------------------------------
@@ -44,6 +47,8 @@ create policy "crear propios" on public.reportes for insert to authenticated
 -- La API entrega geometry en binario; la vista da longitud y latitud. security_invoker
 -- aplica la RLS de reportes: cada ciudadano sigue viendo solo los suyos.
 
+-- Reúne el reporte y su historial para que el móvil y el panel puedan cargar el detalle en
+-- una sola consulta.
 create view public.reportes_detalle with (security_invoker = true) as
 select
   r.id, r.autor, r.tipo, r.lugar_id, r.fecha,

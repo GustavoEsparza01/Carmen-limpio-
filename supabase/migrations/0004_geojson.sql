@@ -1,3 +1,6 @@
+-- Expone las geometrías de PostGIS en vistas y en la función trazado, cuyo GeoJSON usa el
+-- panel para dibujar escenarios.
+
 -- Geometría expuesta como GeoJSON. security_invoker hace que las vistas respeten la RLS de quien consulta:
 -- el público solo recibe el escenario carteles.
 
@@ -28,6 +31,8 @@ grant select on public.lugares_geojson, public.tramos_geojson, public.paradas_ge
   public.recorridos_geojson to anon, authenticated;
 
 -- FeatureCollection lista para el mapa. Pedir la propuesta sin ser administrador es un error, no una lista vacía.
+-- Devuelve el escenario solicitado como una colección de geometrías que el mapa del panel
+-- puede dibujar.
 create function public.trazado(p_escenario public.escenario default 'carteles')
 returns jsonb
 language plpgsql

@@ -1,3 +1,6 @@
+-- Programa la generación de posiciones de demostración por ruta. Las filas alimentan el
+-- marcador que se actualiza en el mapa móvil.
+
 -- Fase 5: camión simulado en Supabase.
 -- Avanza sobre el trazado ilustrativo de carteles (recorridos_ruta, escenario carteles), nunca sobre la
 -- propuesta: el vecino lo ve en la app. No representa la ubicación de ningún camión real.
@@ -9,6 +12,8 @@ create index posiciones_unidad_ruta_idx on public.posiciones_unidad (ruta_id, fe
 
 -- Una vuelta completa a la ruta cada 30 minutos, solo en la ventana del turno y en días con recolección.
 -- La velocidad es de demostración: no sirve para estimar llegadas.
+-- Toma las líneas de las rutas para calcular posiciones de demostración y guardarlas en
+-- posiciones_unidad.
 create function public.simular_camiones()
 returns int
 language plpgsql

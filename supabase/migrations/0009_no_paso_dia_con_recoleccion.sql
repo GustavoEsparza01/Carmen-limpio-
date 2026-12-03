@@ -1,3 +1,6 @@
+-- Amplía la validación del alta para que un reporte de camión ausente corresponda a un día
+-- con recolección en ese lugar.
+
 -- "El camión no pasó" solo vale en un día con recolección en ese lugar, según el cartel.
 -- Evita incidencias falsas, como un "no pasó" en lunes donde solo hay servicio martes, jueves y sábado.
 create or replace function public.preparar_reporte()

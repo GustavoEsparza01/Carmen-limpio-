@@ -1,3 +1,6 @@
+-- Agrega imagen y texto alternativo a los avisos. Configura el almacenamiento de las fotos
+-- que sube el panel y consulta la app.
+
 -- Imagen opcional en los avisos. Bucket privado: la imagen de un aviso publicado la ve cualquiera,
 -- la de un borrador solo administración, para que un aviso sin publicar no se filtre por su imagen.
 

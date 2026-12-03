@@ -1,3 +1,6 @@
+-- Ajusta cómo se compara la ubicación del reporte durante una actualización, dentro del
+-- control de los cambios que recibe el servidor.
+
 -- Con search_path vacío, geometry = geometry es ambiguo: la ubicación se compara en binario.
 create or replace function public.validar_cambio_reporte()
 returns trigger

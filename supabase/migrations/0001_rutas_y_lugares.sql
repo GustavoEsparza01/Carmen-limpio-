@@ -1,3 +1,6 @@
+-- Crea las tablas del catálogo de recolección y usa PostGIS para guardar ubicaciones, tramos
+-- y recorridos que después consumen la app y el panel.
+
 -- Catálogo de consulta: rutas, lugares, horarios y trazados.
 -- Los datos vienen de carteles aportados por el usuario, sin validación oficial.
 
@@ -35,6 +38,8 @@ create table public.lugares (
 create index lugares_ubicacion_idx on public.lugares using gist (ubicacion);
 
 -- Liga lugar, ruta, días y turno. Un lugar puede estar en dos rutas con días distintos.
+-- Relaciona lugares con rutas y días de recolección. El catálogo remoto se forma leyendo
+-- estas relaciones.
 create table public.horarios (
   id bigint generated always as identity primary key,
   lugar_id text not null references public.lugares (id) on delete cascade,

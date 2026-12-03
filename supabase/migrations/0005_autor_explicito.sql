@@ -1,3 +1,6 @@
+-- Actualiza el disparador de alta de reportes para comprobar que el autor indicado coincide
+-- con la sesión que realiza la solicitud.
+
 -- Un reporte a nombre de otra persona se rechaza en lugar de reasignarse en silencio.
 create or replace function public.preparar_reporte()
 returns trigger

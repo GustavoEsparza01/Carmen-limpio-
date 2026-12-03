@@ -1,3 +1,6 @@
+-- Guarda el uso del asistente y aplica los cupos por dispositivo y día mediante la función
+-- registrar_pregunta.
+
 -- Asistente con IA (demo): cuenta preguntas para no agotar la cuota gratuita del proveedor.
 -- No guarda preguntas ni respuestas. El identificador es aleatorio, lo crea la app y no se liga a ninguna cuenta.
 
@@ -14,6 +17,8 @@ alter table public.uso_asistente enable row level security;
 revoke all on public.uso_asistente from public, anon, authenticated;
 
 -- Aparta una pregunta si hay cupo. Devuelve 'ok', 'dispositivo' o 'diario'.
+-- La función del asistente llama a esta operación para consultar y contabilizar uso antes de
+-- consultar al proveedor.
 create function public.registrar_pregunta(p_dispositivo uuid, p_limite_dispositivo int, p_limite_diario int)
 returns text
 language plpgsql

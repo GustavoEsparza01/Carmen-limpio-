@@ -1,3 +1,6 @@
+-- Crea perfiles, unidades, avisos y reportes. Los disparadores preparan reportes, validan
+-- cambios y registran su historial.
+
 -- Cuentas, unidades, avisos, reportes, posiciones y dispositivos.
 
 create type public.rol as enum ('ciudadano', 'administrador');
@@ -17,6 +20,7 @@ create table public.perfiles (
 );
 
 -- Toda cuenta nueva es ciudadana. El rol de administrador solo se asigna desde la base.
+-- El disparador de Auth crea la fila de perfil cuando se registra un usuario.
 create function public.crear_perfil()
 returns trigger
 language plpgsql
@@ -227,6 +231,8 @@ create trigger validar_cambio_reporte
 before update on public.reportes
 for each row execute function public.validar_cambio_reporte();
 
+-- Guarda el seguimiento en el historial que después se muestra en el detalle de la app y el
+-- panel.
 create function public.registrar_historial_reporte()
 returns trigger
 language plpgsql

@@ -1,3 +1,6 @@
+-- Activa las reglas de acceso por fila y declara los permisos de lectura y escritura que
+-- aplican a visitantes, usuarios y administración.
+
 -- RLS activa en todas las tablas.
 -- Público: lugares, rutas, horarios, avisos publicados y trazados del escenario carteles.
 -- Ciudadano: crea y lee solo sus reportes. Administrador: gestión completa, comprobada con es_admin().
