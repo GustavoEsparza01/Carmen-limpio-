@@ -1,3 +1,6 @@
+// Recibe el identificador del lugar desde Inicio o el mapa. Consulta el catálogo, muestra sus
+// horarios y enlaza el mapa de la ruta con el lugar preseleccionado.
+
 import {
   AVISO_HORARIOS,
   AVISO_NO_OFICIAL,
