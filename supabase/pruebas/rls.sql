@@ -1,3 +1,6 @@
+-- Prueba los permisos por fila con distintos roles y valida las reglas de reportes de
+-- Supabase dentro de una transacción de prueba.
+
 -- Pruebas de RLS y reglas de reportes. No dejan rastro: todo ocurre en un solo bloque que
 -- termina con una excepción a propósito, así que Postgres revierte usuarios, reportes y fotos de prueba.
 -- Resultado esperado: un error cuyo mensaje empieza con "PRUEBAS_OK". Cualquier otro mensaje es una falla.
