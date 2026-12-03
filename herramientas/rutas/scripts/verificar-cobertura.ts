@@ -1,3 +1,6 @@
+// Contrasta los recorridos generados con la red vial dirigida y cuenta las calles
+// obligatorias que quedaron pendientes de cubrir.
+
 // Verificación independiente: reconstruye las calles desde OSM y solo lee los recorridos finales.
 import { readFileSync } from 'node:fs';
 const rj = (f: string) => JSON.parse(readFileSync(f, 'utf8'));

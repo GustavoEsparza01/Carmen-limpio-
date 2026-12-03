@@ -1,3 +1,6 @@
+// Construye una propuesta con calles transitables de OpenStreetMap y paradas de referencia.
+// Escribe la cobertura, los recorridos y sus métricas para el mapa y el panel.
+
 // Propuesta propia: 15 zonas equilibradas y un recorrido que cubre todas sus calles.
 // Uso (desde la raíz del proyecto): node scripts/trazar-cobertura.ts
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';

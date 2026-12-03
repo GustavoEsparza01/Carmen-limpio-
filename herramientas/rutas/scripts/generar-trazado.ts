@@ -1,3 +1,6 @@
+// Combina rutas y paradas de salida para producir trazado.generado.ts, que consumen los mapas
+// y las pruebas del paquete compartido.
+
 // Genera el trazado de consulta para las apps. Ejecutar desde herramientas/rutas.
 // Solo usa el escenario `carteles`: cobertura.geojson y recorridos.geojson son de `propuesta`.
 import { readFileSync, writeFileSync } from 'node:fs';

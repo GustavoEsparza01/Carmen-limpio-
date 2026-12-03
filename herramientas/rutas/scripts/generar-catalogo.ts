@@ -1,3 +1,6 @@
+// Combina los datos de rutas y ubicaciones para escribir el catálogo TypeScript que utiliza
+// la app cuando arranca con los datos incluidos.
+
 // Genera el catálogo de consulta para las apps desde los carteles. Ejecutar desde herramientas/rutas.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { idLugar } from '../../../packages/compartido/src/busqueda.ts';

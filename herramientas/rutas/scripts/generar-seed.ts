@@ -1,3 +1,6 @@
+// Convierte el catálogo y los trazos GeoJSON en sentencias SQL para supabase/seed.sql. Ese
+// archivo carga los datos de demostración de la base.
+
 // Genera supabase/seed.sql con ambos escenarios sin duplicar rutas: node scripts/generar-seed.ts
 // Ejecutar desde herramientas/rutas. Fuentes: carteles (data/), trazado (salida/) y el catálogo de compartido.
 import { readFileSync, writeFileSync } from 'node:fs';

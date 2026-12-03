@@ -1,3 +1,6 @@
+// Une paradas del catálogo mediante la red vial de OpenStreetMap. Escribe los trazos, paradas
+// y el resumen que reciben las demás herramientas.
+
 // Traza las 15 rutas sobre la red vial de OSM: node scripts/trazar-rutas.ts
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 type P = { lat: number; lon: number };

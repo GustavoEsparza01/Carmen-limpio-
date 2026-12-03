@@ -1,3 +1,6 @@
+// Extrae los tramos de servicio y las cifras que necesita la vista Escenarios. Escribe el
+// resultado en apps/panel/public/datos.
+
 // Genera los datos de comparación del panel. Ejecutar desde herramientas/rutas.
 // Solo cifras: la geometría de `propuesta` ya no se publica como archivo; el panel la pide a Supabase,
 // donde la RLS la reserva a administración.

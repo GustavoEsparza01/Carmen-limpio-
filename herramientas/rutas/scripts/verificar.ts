@@ -1,3 +1,6 @@
+// Verifica los archivos de rutas y paradas frente a la red vial. Imprime conteos de
+// conectividad y confianza para revisar la salida.
+
 // Verificación independiente del trazador: alcance en ambos sentidos y continuidad de cada tramo.
 import { readFileSync } from 'node:fs';
 const rj = (f: string) => JSON.parse(readFileSync(f, 'utf8'));

@@ -1,3 +1,5 @@
+// Inicia el servidor local para abrir los mapas HTML generados en el navegador.
+
 // Sirve el mapa de revisión en http://localhost:4173
 import { createServer } from 'node:http';
 import { readFileSync } from 'node:fs';

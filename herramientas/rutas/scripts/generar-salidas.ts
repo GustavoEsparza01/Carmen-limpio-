@@ -1,3 +1,6 @@
+// Convierte el GeoJSON y el resumen de rutas en el mapa HTML y la tabla CSV de validación de
+// herramientas/rutas/salida.
+
 // Genera el mapa Leaflet de revisión a partir de salida/*: node scripts/generar-salidas.ts. El seed lo escribe generar-seed.ts.
 import { readFileSync, writeFileSync } from 'node:fs';
 const rutas = JSON.parse(readFileSync('salida/rutas.geojson', 'utf8'));

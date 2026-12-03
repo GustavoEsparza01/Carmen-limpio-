@@ -1,3 +1,6 @@
+// Lee la cobertura y sus resúmenes y construye una página interactiva para revisar la
+// propuesta de recorridos.
+
 // Genera el mapa de la propuesta de cobertura: node scripts/generar-cobertura.ts. El seed lo escribe generar-seed.ts.
 import { readFileSync, writeFileSync } from 'node:fs';
 const cobertura = JSON.parse(readFileSync('salida/cobertura.geojson', 'utf8'));
