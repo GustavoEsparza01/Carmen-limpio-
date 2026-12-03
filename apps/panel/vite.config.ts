@@ -1,3 +1,6 @@
+// Configura la compilación de Vite para el panel React y la lectura de variables de entorno
+// desde la raíz del proyecto.
+
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
