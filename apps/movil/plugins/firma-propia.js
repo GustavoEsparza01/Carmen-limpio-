@@ -1,3 +1,6 @@
+// Plugin de Expo que ajusta el archivo Gradle de Android para firmar compilaciones de
+// publicación con la configuración de firma disponible.
+
 const { withAppBuildGradle } = require('expo/config-plugins');
 
 const MARCA = 'CARMEN_UPLOAD_STORE_FILE';

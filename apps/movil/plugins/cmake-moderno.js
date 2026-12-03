@@ -1,3 +1,6 @@
+// Plugin de Expo que ajusta la configuración de CMake del proyecto Android durante la
+// generación nativa.
+
 const { withAppBuildGradle } = require('expo/config-plugins');
 
 const VERSION = '3.31.6';
