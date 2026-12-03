@@ -1,3 +1,6 @@
+// Configura las páginas HTML que Vite compila e inserta en la presentación los valores
+// definidos en contenido.ts.
+
 import { resolve } from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
 import { valores } from './contenido.ts';

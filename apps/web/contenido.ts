@@ -1,3 +1,6 @@
+// Define los datos opcionales de equipo, contacto y descarga. Vite los sustituye en la página
+// de presentación al preparar el sitio.
+
 import {
   AVISO_FUENTE_HOY,
   AVISO_HORARIOS,
