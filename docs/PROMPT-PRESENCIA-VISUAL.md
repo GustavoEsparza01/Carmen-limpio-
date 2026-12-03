@@ -1,3 +1,8 @@
+<!--
+Referencia visual del proyecto para revisar la identidad, la interfaz y la forma de
+presentar sus mapas y recorridos.
+-->
+
 # Carmen Limpio: prompt de presencia visual
 
 Trabaja en la rama `presencia-visual`. El objetivo es que la app deje de sentirse simple y que, desde que se abre, se vea como un producto completo y útil. **Esta etapa es solo de front: el backend queda para después.**

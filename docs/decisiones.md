@@ -1,3 +1,8 @@
+<!--
+Registro de las decisiones del proyecto. Aporta contexto para entender por qué el código
+separa carteles, supuestos y propuestas de recorrido.
+-->
+
 # Decisiones
 
 Registro de decisiones del proyecto. Lo marcado como **supuesto** sigue sin confirmar.

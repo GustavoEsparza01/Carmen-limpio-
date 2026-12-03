@@ -1,3 +1,8 @@
+<!--
+Documento de alcance y requisitos del proyecto que sirve como referencia para las
+pantallas, el catálogo y lo que presenta la aplicación.
+-->
+
 # Carmen Limpio: prompt maestro de desarrollo
 
 Eres el agente de desarrollo de **Carmen Limpio**. Este documento contiene la idea, las decisiones tomadas, el estado actual y el plan. Léelo completo antes de actuar y trabaja siempre en español: conversación, documentación, interfaz y mensajes de commit.
