@@ -1,3 +1,6 @@
+// Presenta las rutas del catálogo por turno. Cada fila lleva al mapa de la ruta elegida y
+// pasa su identificador en la URL.
+
 import {
   AVISO_HORARIOS,
   AVISO_NO_OFICIAL,
