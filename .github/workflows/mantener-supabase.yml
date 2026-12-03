@@ -1,3 +1,6 @@
+# Workflow programado y manual que realiza lecturas de mantenimiento relacionadas con
+# Supabase y registra el resultado en GitHub Actions.
+
 # El plan gratis de Supabase pausa el proyecto tras 7 días con poca actividad.
 # Esta tarea hace una consulta real a la base cada 3 días para mantenerlo activo.
 # Usa la clave anon (solo lee lo público) guardada en los secretos del repositorio.
