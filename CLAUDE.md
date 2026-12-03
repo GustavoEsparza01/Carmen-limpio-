@@ -1,3 +1,8 @@
+<!--
+Guía de trabajo para el repositorio. Complementa el README con la estructura del código y
+criterios de mantenimiento de los distintos espacios.
+-->
+
 # Carmen Limpio
 
 Plataforma para consultar y dar seguimiento a la recolección de residuos en Ciudad del Carmen, Campeche: app móvil para ciudadanos y panel web para administradores. El detalle completo está en `docs/PROMPT-CARMEN-LIMPIO.md`; las decisiones, en `docs/decisiones.md`.

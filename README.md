@@ -1,3 +1,12 @@
+<!--
+Los package.json declaran los scripts y dependencias de npm. El archivo package-lock.json
+fija sus versiones instaladas. Los tsconfig.json definen cómo se comprueba TypeScript.
+apps/movil/app.json controla la configuración de Expo y
+apps/panel/public/datos/escenarios.json alimenta la vista Escenarios. Los JSON de
+herramientas/rutas/data contienen las entradas geográficas y del catálogo. Los GeoJSON y
+CSV de salida se usan para inspeccionar sus recorridos y paradas.
+-->
+
 # Carmen Limpio
 
 Plataforma para consultar y dar seguimiento a la recolección de residuos urbanos en Ciudad del Carmen, Campeche.

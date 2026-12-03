@@ -1,3 +1,6 @@
+# Excluye archivos locales y generados que aparecerían al instalar, configurar o compilar los
+# distintos espacios de trabajo.
+
 node_modules/
 dist/
 *.tsbuildinfo
