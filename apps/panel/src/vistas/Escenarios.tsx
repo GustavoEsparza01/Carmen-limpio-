@@ -1,3 +1,6 @@
+// Compara los trazos de carteles y de propuesta. Pide el GeoJSON remoto a la función trazado
+// y usa los datos preparados para el panel cuando corresponde.
+
 import { ATRIBUCION_OSM, AVISO_ILUSTRATIVO, COLORES, trazadoDeRuta } from '@carmen-limpio/compartido';
 import type { Feature, FeatureCollection } from 'geojson';
 import { geoJSON, latLngBounds, type LatLngBounds, type LatLngTuple } from 'leaflet';

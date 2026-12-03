@@ -1,3 +1,6 @@
+// Resume rutas, unidades y confianza de las ubicaciones a partir del catálogo y los datos
+// disponibles en el contexto del panel.
+
 import {
   contarConfianza,
   entradasSinUbicar,

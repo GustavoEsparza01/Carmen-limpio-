@@ -1,3 +1,6 @@
+// Administra avisos, publicación, imágenes y lugares asociados. La pestaña móvil de Avisos
+// lee las publicaciones vigentes.
+
 import { BUCKET_IMAGENES_AVISOS, coincide, LUGARES, type TipoAviso } from '@carmen-limpio/compartido';
 import { useCallback, useEffect, useMemo, useState, type FormEvent } from 'react';
 import { aCampoMerida, desdeCampoMerida, fechaLegible } from '../fechas';
@@ -288,6 +291,8 @@ function FormularioAviso({
       if (fallo) throw fallo;
       const id = (data as { id: number }).id;
 
+      // La tabla de relación recibe la lista actual de lugares. El aviso conserva su ID
+      // aunque cambie esa lista.
       const { error: falloBorrar } = await supabase.from('avisos_lugares').delete().eq('aviso_id', id);
       if (falloBorrar) throw falloBorrar;
       if (b.lugares.length > 0) {

@@ -1,3 +1,6 @@
+// Lee la vista reportes_detalle y pasa sus filas a las reglas compartidas para alimentar las
+// cifras, gráficas y marcadores del panel.
+
 import {
   ATRIBUCION_OSM,
   calcularEstadisticas,

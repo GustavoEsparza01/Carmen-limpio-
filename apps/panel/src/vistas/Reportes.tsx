@@ -1,3 +1,6 @@
+// Presenta los reportes y sus incidencias. Al guardar el seguimiento, actualiza el estado y
+// la nota del reporte en Supabase.
+
 import {
   ATRIBUCION_OSM,
   BUCKET_FOTOS_REPORTES,
@@ -274,6 +277,8 @@ function Detalle({
     };
   }, [reporte.foto]);
 
+  // El formulario actualiza la fila del reporte. Los disparadores de Supabase aplican las
+  // reglas del estado y registran el cambio en el historial.
   const guardar = async (e: FormEvent) => {
     e.preventDefault();
     if (!supabase || !nuevo || guardando) return;

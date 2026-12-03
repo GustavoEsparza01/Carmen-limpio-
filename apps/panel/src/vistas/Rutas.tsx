@@ -1,3 +1,6 @@
+// Edita los días y las asociaciones entre lugares y rutas en horarios. Estos datos alimentan
+// el catálogo que consume la app móvil.
+
 import {
   AVISO_POR_CONFIRMAR,
   coincide,

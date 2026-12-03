@@ -1,3 +1,6 @@
+// Edita el inventario de unidades y sus periodos de asignación a rutas. Trabaja con las
+// tablas unidades, asignaciones y rutas.
+
 import { diaAnterior, etiquetaRuta, planAsignacion, type Turno } from '@carmen-limpio/compartido';
 import { useCallback, useEffect, useState } from 'react';
 import { useDatosPanel } from '../Acceso';
@@ -78,6 +81,7 @@ export function Unidades() {
   }
   if (!unidades) return <p className="suave">Cargando unidades…</p>;
 
+  // Las fechas de inicio y fin determinan qué asignación aparece como actual en el panel.
   const vigentes = asignaciones.filter((a) => vigente(a, hoy));
   const turnoDe = (rutaId: string) => rutas.find((r) => r.id === rutaId)?.turno;
 
