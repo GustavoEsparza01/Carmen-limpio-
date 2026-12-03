@@ -1,3 +1,6 @@
+// Actualiza el reloj de la página con la hora de Mérida y conecta los controles del recorrido
+// con los pasos y capturas de index.html.
+
 // Mejora progresiva: sin JavaScript la página se lee completa (todas las leyendas visibles).
 document.documentElement.classList.add('js');
 

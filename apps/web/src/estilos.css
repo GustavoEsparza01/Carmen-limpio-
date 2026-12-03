@@ -1,3 +1,8 @@
+/*
+Aplica la identidad visual a la presentación pública y a las páginas de confirmación,
+recuperación y privacidad.
+*/
+
 /* Anton (rótulos) y Figtree (texto): ambas con licencia OFL, servidas desde el sitio. */
 @import '@fontsource/anton/latin-400.css';
 

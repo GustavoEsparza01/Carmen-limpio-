@@ -1,3 +1,6 @@
+// Lee los datos de recuperación de la URL y envía la nueva contraseña a Supabase Auth.
+// Actualiza los estados del formulario según la respuesta.
+
 import { mensajeError, validarClave } from '@carmen-limpio/compartido';
 
 // El enlace de «Olvidé mi contraseña» llega con una sesión temporal al final de la dirección (#access_token=…&type=recovery).
@@ -37,6 +40,8 @@ if (!token || !url || !anon) {
   clave.focus();
 }
 
+// El formulario valida primero ambos campos. Si son correctos, el enlace de recuperación
+// autoriza la petición que actualiza la contraseña.
 formulario.addEventListener('submit', async (evento) => {
   evento.preventDefault();
   const problema =
