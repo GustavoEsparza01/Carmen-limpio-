@@ -1,3 +1,6 @@
+# Configuración del entorno local de Supabase. Controla los servicios, la carga de datos, la
+# autenticación y las funciones del proyecto.
+
 #:schema https://supabase.com/schemas/config/v1.json
 # For detailed configuration reference documentation, visit:
 # https://supabase.com/docs/guides/local-development/cli/config

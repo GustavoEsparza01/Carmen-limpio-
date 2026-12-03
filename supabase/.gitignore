@@ -1,3 +1,5 @@
+# Excluye el estado temporal y la configuración local que genera la CLI de Supabase.
+
 # Supabase
 .branches
 .temp

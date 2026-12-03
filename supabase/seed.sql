@@ -1,3 +1,6 @@
+-- Carga el catálogo, las geometrías y las asignaciones de demostración al inicializar la
+-- base. Su fuente es el generador de herramientas/rutas.
+
 -- Generado por herramientas/rutas/scripts/generar-seed.ts. No editar a mano.
 -- Datos de carteles sin validación oficial. Trazos ilustrativos. Unidades y asignaciones ilustrativas.
 
