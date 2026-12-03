@@ -1,3 +1,6 @@
+// Coordina las preguntas escritas o dictadas. Presenta mensajes en el chat, enlaza los
+// lugares detectados y usa estado/asistente y estado/voz para las consultas y el audio.
+
 import {
   AVISO_ASISTENTE,
   AVISO_ASISTENTE_CORTO,
@@ -175,6 +178,8 @@ export default function Asistente() {
     setTexto('');
     agregar({ de: 'persona', texto: pregunta });
 
+    // Primero se intenta responder con el catálogo local. La función de Supabase se usa
+    // cuando las reglas de horarios no resuelven la pregunta.
     const primero = guardados[0];
     const local = responderHorario(pregunta, new Date(), primero && lugarPorId(primero.lugarId));
     if (local) {

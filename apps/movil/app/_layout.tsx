@@ -1,3 +1,6 @@
+// Punto de entrada del navegador móvil. Monta los proveedores de catálogo, lugares guardados
+// y cuenta para que las pantallas compartan sus datos.
+
 import { COLORES } from '@carmen-limpio/compartido';
 import { Stack } from 'expo-router';
 import { ProveedorCatalogo } from '../estado/catalogo';

@@ -1,3 +1,6 @@
+// Guía la primera visita. Permite elegir un lugar y un recordatorio mediante el estado de
+// guardados antes de llevar al inicio.
+
 import {
   AVISO_HORARIOS,
   AVISO_NO_OFICIAL,
